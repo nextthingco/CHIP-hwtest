@@ -8,6 +8,6 @@ Homepage: http://nextthing.co
 
 Package: chip-hwtest
 Architecture: armhf
-Depends: ${misc:Depends}, stress, lshw, bc, gawk, mtd-utils-mlc | mtd-utils
+Depends: ${misc:Depends}, stress, lshw, bc, gawk, mtd-utils, iw
 Description: C.H.I.P hardware diagnostic
  Series of tests for checking the status of chip hardware.
